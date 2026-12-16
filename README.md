@@ -46,6 +46,7 @@ Currently: Software Engineering Intern at a Stealth Startup and AI Engineer at B
 
 ### Open Source Contributions
 
+- **[swaggo/swag — PR #2248](https://github.com/swaggo/swag/pull/2248)** (Go) — Added support for the `deprecated` struct tag on model fields: `deprecated:"true"` sets `deprecated: true` in both Swagger 2.0 and OpenAPI 3.1 output, and any other value is treated as a deprecation message appended to the description. Status: merged.
 - **[UKGovernmentBEIS/inspect_ai — PR #6364](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6364)** (Python) — Together batch API failed on together SDK 3.x: the SDK builds paths already including `/v1`, so the base URL produced `.../v1/v1/files`. Stripped one trailing `/v1` on 3.x only, in both batch clients. Status: open.
 - **[authorjapps/zerocode — PR #813](https://github.com/authorjapps/zerocode/pull/813)** (Java) — Added a `DelayExecutor` with a `DELAY` method for configurable millisecond waits, usable as `util://DelayExecutor`. Status: open.
 - **[oxynote/oxynote — PR #360](https://github.com/oxynote/oxynote/pull/360)** (TypeScript) — Desktop builds bundle all 849 selectable title icons (~545 KB) but the icon client bundle limit was 256 KB for every build, so `pnpm package:desktop` failed; raised the limit to 1024 KB for desktop builds only. Status: merged.
